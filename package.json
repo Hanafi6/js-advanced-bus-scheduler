@@ -1,0 +1,30 @@
+{
+  "name": "blog",
+  "version": "1.0.0",
+  "description": "Building an In-Memory Event-Driven",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node examples/demo.js"
+  },
+  "keywords": [
+    "event-emitter",
+    "task-scheduler",
+    "event-loop",
+    "microtasks",
+    "javascript"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hanafi6/js-advanced-bus-scheduler.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Hanafi6/js-advanced-bus-scheduler/issues"
+  },
+  "homepage": "https://github.com/Hanafi6/js-advanced-bus-scheduler#readme"
+}
