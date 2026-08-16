@@ -2,9 +2,9 @@
  * Micro-task & Macro-task Concurrency Limiter and Scheduler
  */
 export class TaskScheduler {
-  #concurrency; // أقصى عدد للمهام التي تعمل بالتوازي
-  #running = 0; // عدد المهام الشغالة حالياً
-  #queue = [];   // الطابور اللي بتستنى فيه المهام
+  #concurrency;
+  #running = 0;
+  #queue = [];
 
   constructor(concurrency = 3) {
     this.#concurrency = concurrency;
@@ -41,9 +41,9 @@ export class TaskScheduler {
     const { taskFn, resolve, reject } = this.#queue.shift();
     this.#running++;
 
-
     // Enqueue job via microtask engine boundary
     queueMicrotask(async () => {
+
       try {
         const result = await taskFn();
         resolve(result);
